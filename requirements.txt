@@ -1,0 +1,25 @@
+# ============================================================
+# Earthquake Prediction ML — Requirements
+# KKR Gen AI Innovations | https://kkrgenaiinnovations.com
+# ============================================================
+
+# Core data science
+numpy>=1.24.0
+pandas>=2.0.0
+
+# Machine learning
+scikit-learn>=1.3.0
+joblib>=1.3.0
+
+# Visualization
+matplotlib>=3.7.0
+seaborn>=0.12.0
+
+# Jupyter notebook support
+jupyter>=1.0.0
+ipykernel>=6.0.0
+nbformat>=5.7.0
+
+# Optional: faster boosting (uncomment if needed)
+# xgboost>=2.0.0
+# lightgbm>=4.0.0
